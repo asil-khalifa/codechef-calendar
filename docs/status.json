@@ -1,9 +1,9 @@
 {
-  "upcoming_contests": 6,
+  "upcoming_contests": 5,
   "next_contest": {
-    "code": "START267",
-    "name": "Starters 267 (Rated till 6 Star)",
-    "start_iso": "2026-12-02T20:00:00+05:30"
+    "code": "START268",
+    "name": "Starters 268",
+    "start_iso": "2026-12-09T20:00:00+05:30"
   },
   "feeds": [
     "codechef-all.ics",
