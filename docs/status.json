@@ -1,9 +1,9 @@
 {
-  "upcoming_contests": 1,
+  "upcoming_contests": 2,
   "next_contest": {
-    "code": "START272",
-    "name": "Starters 272",
-    "start_iso": "2027-01-06T20:00:00+05:30"
+    "code": "DSAMONDAY036",
+    "name": "Monday Munch - DSA Challenge 036 (Rated)",
+    "start_iso": "2027-01-04T19:00:00+05:30"
   },
   "feeds": [
     "codechef-all.ics",
